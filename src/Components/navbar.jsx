@@ -57,29 +57,32 @@ export default function Navbar() {
   };
 
   const navLinkClass = (id) =>
-    `rounded-full px-3 py-2 text-sm font-semibold transition ${
-      activeSection === id ? "bg-accent/10 text-accent" : "text-muted hover:text-ink"
+    `relative inline-flex min-h-[44px] items-center px-3 text-sm font-semibold transition duration-[180ms] ${
+      activeSection === id ? "text-accent" : "text-muted hover:text-ink"
     }`;
 
   return (
     <>
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[80] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-fg"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[80] focus:rounded-button focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-fg"
       >
         Skip to content
       </a>
 
       <header
-        className={`sticky top-0 z-50 border-b transition ${
-          scrolled ? "border-line bg-bg/90 backdrop-blur-md" : "border-transparent bg-bg/80 backdrop-blur-sm"
+        className={`sticky top-0 z-[70] border-b border-line backdrop-blur-md transition duration-[180ms] ${
+          scrolled ? "bg-bg/90" : "bg-bg/80"
         }`}
       >
-        <nav className="mx-auto flex max-w-content items-center justify-between gap-4 px-4 py-3 sm:px-6" aria-label="Primary">
+        <nav
+          className="mx-auto flex max-w-content items-center justify-between gap-4 px-5 py-3 md:px-6"
+          aria-label="Primary"
+        >
           <a
             href={`#${navbarData.brand.scrollTo}`}
             onClick={(event) => handleNavigate(event, navbarData.brand.scrollTo)}
-            className="font-display text-lg font-semibold tracking-tight text-ink"
+            className="inline-flex min-h-[44px] items-center font-display text-lg font-semibold tracking-tight text-ink"
           >
             {navbarData.brand.label}
           </a>
@@ -95,6 +98,12 @@ export default function Navbar() {
                     aria-current={activeSection === item.id ? "true" : undefined}
                   >
                     {item.label}
+                    {activeSection === item.id ? (
+                      <span
+                        className="absolute inset-x-3 bottom-1.5 h-0.5 rounded-full bg-accent"
+                        aria-hidden="true"
+                      />
+                    ) : null}
                   </a>
                 </li>
               ))}
@@ -109,7 +118,7 @@ export default function Navbar() {
             <ThemeToggle />
             <button
               type="button"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line bg-surface text-ink"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-button border border-line bg-surface text-ink transition duration-[180ms] hover:border-accent hover:text-accent"
               aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isOpen}
               aria-controls="mobile-navigation"
@@ -129,6 +138,7 @@ export default function Navbar() {
             initial={reduceMotion ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={reduceMotion ? undefined : { opacity: 0 }}
+            transition={{ duration: 0.18 }}
           >
             <button
               type="button"
@@ -137,10 +147,11 @@ export default function Navbar() {
               onClick={() => setIsOpen(false)}
             />
             <motion.div
-              className="absolute inset-x-4 top-20 rounded-3xl border border-line bg-surface p-4 shadow-card"
-              initial={reduceMotion ? false : { opacity: 0, y: -12 }}
+              className="absolute inset-x-5 top-20 rounded-card border border-line bg-surface p-4 shadow-card"
+              initial={reduceMotion ? false : { opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={reduceMotion ? undefined : { opacity: 0, y: -12 }}
+              exit={reduceMotion ? undefined : { opacity: 0, y: -8 }}
+              transition={{ duration: 0.18 }}
             >
               <ul className="flex flex-col gap-1">
                 {navbarData.navItems.map((item) => (
@@ -148,8 +159,8 @@ export default function Navbar() {
                     <a
                       href={`#${item.id}`}
                       onClick={(event) => handleNavigate(event, item.id)}
-                      className={`block rounded-2xl px-4 py-3 text-base font-semibold ${
-                        activeSection === item.id ? "bg-accent/10 text-accent" : "text-ink"
+                      className={`flex min-h-[44px] items-center rounded-button px-4 py-3 text-base font-semibold transition duration-[180ms] ${
+                        activeSection === item.id ? "bg-accent/10 text-accent" : "text-ink hover:bg-elevated"
                       }`}
                       aria-current={activeSection === item.id ? "true" : undefined}
                     >

@@ -18,7 +18,7 @@ export default function SocialLinks({ links, className = "" }) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={link.label}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line bg-surface text-lg text-ink transition hover:border-accent hover:text-accent"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-button border border-line bg-surface text-lg text-ink transition duration-[180ms] hover:border-accent hover:text-accent"
             >
               {Icon ? <Icon aria-hidden="true" /> : link.label}
             </a>

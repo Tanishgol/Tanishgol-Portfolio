@@ -3,24 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --bg: 244 247 248;
+  --bg: 248 250 252;
   --surface: 255 255 255;
-  --ink: 16 24 32;
+  --elevated: 241 245 249;
+  --ink: 15 23 42;
   --muted: 71 85 99;
-  --line: 214 223 228;
-  --accent: 15 118 110;
+  --subtle: 100 116 139;
+  --line: 226 232 240;
+  --accent: 79 70 229;
   --accent-fg: 255 255 255;
+  --highlight: 16 185 129;
   color-scheme: light;
 }
 
 .dark {
-  --bg: 10 14 18;
-  --surface: 18 24 31;
-  --ink: 236 242 246;
-  --muted: 156 170 181;
-  --line: 39 50 61;
-  --accent: 45 212 191;
-  --accent-fg: 8 16 22;
+  --bg: 11 17 32;
+  --surface: 17 24 39;
+  --elevated: 23 32 51;
+  --ink: 248 250 252;
+  --muted: 166 176 195;
+  --subtle: 148 163 184;
+  --line: 39 52 73;
+  --accent: 129 140 248;
+  --accent-fg: 11 17 32;
+  --highlight: 16 185 129;
   color-scheme: dark;
 }
 

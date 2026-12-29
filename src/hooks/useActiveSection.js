@@ -22,7 +22,7 @@ export function useActiveSection(sectionIds) {
       },
       {
         rootMargin: "-30% 0px -55% 0px",
-        threshold: [0.15, 0.35, 0.6],
+        threshold: 0,
       }
     );
 
