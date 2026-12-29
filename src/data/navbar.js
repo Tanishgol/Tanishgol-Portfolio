@@ -1,19 +1,18 @@
 export const navbarData = {
   brand: {
-    label: "<TG />",
-    scrollTo: "developerinformation",
+    label: "Tanishgol",
+    scrollTo: "home",
   },
-
   navItems: [
     { id: "about", label: "About" },
+    { id: "skills", label: "Skills" },
     { id: "education", label: "Education" },
-    { id: "work", label: "Work" },
+    { id: "experience", label: "Experience" },
+    { id: "projects", label: "Projects" },
     { id: "testimonials", label: "Testimonials" },
     { id: "contact", label: "Contact" },
   ],
-
   cv: {
-    filePath: "/Tanish_CV.pdf",
     fileName: "Tanish_CV.pdf",
     buttonText: "Download CV",
   },

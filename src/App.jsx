@@ -1,29 +1,29 @@
-import Navbar from "./Components/navbar";
-import Devinfo from "./Components/devinfo";
-import Aboutme from "./Components/aboutme";
-import Skills from "./Components/skills";
-import Education from "./Components/education";
-import Experience from "./Components/experience";
-import Work from "./Components/work";
-import Testimonials from "./Components/testimonials";
-import Getintouch from "./Components/Getintouch";
-import Footer from "./Components/footer";
+import Navbar from "./Components/Navbar";
+import Hero from "./Components/Hero";
+import About from "./Components/About";
+import Skills from "./Components/Skills";
+import Education from "./Components/Education";
+import Experience from "./Components/Experience";
+import Projects from "./Components/Projects";
+import Testimonials from "./Components/Testimonials";
+import Contact from "./Components/Contact";
+import Footer from "./Components/Footer";
 
-function App() {
+export default function App() {
   return (
     <>
       <Navbar />
-      <Devinfo />
-      <Aboutme />
-      <Skills />
-      <Education />
-      <Experience />
-      <Work />
-      <Testimonials />
-      <Getintouch />
+      <main id="main-content">
+        <Hero />
+        <About />
+        <Skills />
+        <Education />
+        <Experience />
+        <Projects />
+        <Testimonials />
+        <Contact />
+      </main>
       <Footer />
     </>
   );
 }
-
-export default App;

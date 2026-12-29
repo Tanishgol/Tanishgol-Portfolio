@@ -1,49 +1,40 @@
+import SectionHeading from "./ui/SectionHeading";
+import FadeIn from "./ui/FadeIn";
 import { testimonialsData } from "../data/testimonials";
 
-const Testimonials = () => {
-    return (
-        <section id={testimonialsData.sectionId} className="py-16 dark:bg-black">
-            <div className="mx-auto max-w-6xl px-4">
-                <div className="mb-12 text-center">
-                    <button className="mt-10 rounded-lg bg-gray-700 px-6 py-3 text-lg font-semibold text-white shadow-sm transition hover:bg-gray-800 dark:bg-gray-200 dark:text-black dark:hover:bg-white">
-                        {testimonialsData.title}
-                    </button>
-                    <h2 className="mt-4 text-2xl font-bold text-gray-900 dark:text-white">
-                        {testimonialsData.subtitle}
-                    </h2>
-                </div>
+export default function Testimonials() {
+  return (
+    <section id={testimonialsData.sectionId} className="py-16 sm:py-20">
+      <div className="mx-auto max-w-content px-4 sm:px-6">
+        <SectionHeading
+          eyebrow={testimonialsData.eyebrow}
+          title={testimonialsData.title}
+          subtitle={testimonialsData.subtitle}
+        />
 
-                <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 justify-items-center">
-                    {testimonialsData.testimonials.map((testimonial, index) => (
-                        <div key={index} className="h-full w-full max-w-sm">
-                            <div className="flex h-full flex-col rounded-2xl bg-white p-6 text-center shadow-sm dark:bg-white/5 dark:shadow-none">
-                                <img
-                                    src={testimonial.avatar}
-                                    className="mx-auto mb-4 h-[100px] w-[100px] rounded-full object-cover"
-                                    loading="lazy"
-                                    alt={testimonial.avatarAlt}
-                                />
-
-                                <blockquote className="mb-4 text-gray-700 dark:text-gray-300">
-                                    <p className="leading-relaxed">
-                                        "{testimonial.quote}"
-                                    </p>
-                                </blockquote>
-
-                                <h5 className="text-lg font-bold text-gray-900 dark:text-white">
-                                    {testimonial.name}
-                                </h5>
-
-                                <p className="mt-1 text-gray-500 dark:text-gray-400">
-                                    {testimonial.role}
-                                </p>
-                            </div>
-                        </div>
-                    ))}
-                </div>
-            </div>
-        </section>
-    );
-};
-
-export default Testimonials;
+        <div className="grid gap-5 md:grid-cols-3">
+          {testimonialsData.testimonials.map((testimonial, index) => (
+            <FadeIn key={testimonial.name} delay={index * 0.05} className="h-full">
+              <figure className="flex h-full flex-col rounded-3xl border border-line bg-surface p-6 shadow-card">
+                <img
+                  src={testimonial.avatar}
+                  alt={testimonial.avatarAlt}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-16 w-16 rounded-full object-cover"
+                />
+                <blockquote className="mt-5 flex-1 text-sm leading-relaxed text-muted">
+                  <p>“{testimonial.quote}”</p>
+                </blockquote>
+                <figcaption className="mt-5">
+                  <p className="font-display text-base font-semibold text-ink">{testimonial.name}</p>
+                  <p className="mt-1 text-sm text-muted">{testimonial.role}</p>
+                </figcaption>
+              </figure>
+            </FadeIn>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

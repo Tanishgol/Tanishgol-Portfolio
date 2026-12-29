@@ -1,102 +1,56 @@
-# Tanish Gol — Portfolio
+# Tanishgol — Portfolio
 
-A personal portfolio built with React + Vite and styled with TailwindCSS. Component-driven and data-driven — content lives in `src/data` and UI is composed from `src/Components`.
+A personal portfolio built with React, Vite, and Tailwind CSS. Content lives in `src/data`, and the UI is composed from reusable components in `src/Components`.
 
-## Quick overview
+## Overview
 
-- Responsive single-page portfolio showcasing: hero, about, skills, experience, projects, testimonials, and contact.
-- Dark / Light theme with persisted preference.
-- Data-driven: update `src/data/*` to change content without touching components.
-- Deployed-ready (GitHub Pages configured in package.json).
-
-## Features
-
-- Hero / developer info
-- About & skills sections
-- Experience timeline
-- Projects / work gallery with links
-- Testimonials
-- Contact form (client-side, uses local storage / toasts)
-- Theme toggle (dark/light)
-- Mobile-friendly navigation and animations
+- Single-page portfolio with hero, about, skills, education, experience, projects, testimonials, and contact
+- Light and dark themes with persisted preference
+- GitHub Pages deployment under `/Tanishgol-Portfolio/`
 
 ## Tech stack
 
-- React (Vite)
-- TailwindCSS
-- Framer Motion, react-icons
-- react-hot-toast (notifications)
-- Optional: gh-pages for deployment
+- React 18 + Vite
+- Tailwind CSS
+- Framer Motion
+- React Icons
+- React Hot Toast
 
-## Project structure (important)
+## Project structure
 
-- index.html
-- package.json
-- vite.config.js
-- tailwind.config.cjs
-- src/
-  - main.jsx — entry, theme init
-  - App.jsx — app composition
-  - index.css — global styles
-  - Components/ — Navbar, ThemeToggle, DevInfo, About, Skills, Experience, Work, Testimonials, GetInTouch, Footer
-  - data/ — nav, devinfo, about, skills, experience, work, testimonials, contact
-  - Assets/ — images and static media
-- public/
-  - Tanish_CV.pdf (CV download)
+- `index.html` — document metadata and SEO tags
+- `vite.config.js` — Vite config, including the GitHub Pages base path
+- `src/main.jsx` — app entry and theme initialization
+- `src/App.jsx` — page composition
+- `src/Components/` — section and UI components
+- `src/data/` — portfolio content
+- `src/Assets/` — images and logos
+- `public/Tanish_CV.pdf` — CV download
 
 ## Setup
 
-1. Install dependencies
-
 ```bash
 npm install
-```
-
-2. Run dev server
-
-```bash
 npm run dev
 ```
 
-3. Build
+## Build and preview
 
 ```bash
 npm run build
-```
-
-4. Preview production build
-
-```bash
 npm run preview
 ```
 
-5. Deploy (if configured)
+## Deploy
 
 ```bash
 npm run deploy
 ```
 
-## How to update content
+The production build uses the `/Tanishgol-Portfolio/` base path so assets and the CV download work on GitHub Pages.
 
-- Edit data files in `src/data/` (e.g. `work.js`, `about.js`) to change text, projects, and links.
-- Replace images in `src/Assets/` and reference them from data files.
-- CV: replace `public/Tanish_CV.pdf`.
+## Updating content
 
-## Theming
-
-- Theme preference saved in `localStorage`.
-- Theme toggle component updates `document.documentElement.classList` for Tailwind dark mode.
-
-## Notes & tips
-
-- Keep content changes in `src/data/` for minimal risk.
-- Check `vite.config.js` base path if deploying to a subpath.
-- Add a LICENSE file (MIT recommended) if you want explicit licensing.
-
-## Contact
-
-- Update contact and social links in `src/data/contact.js`.
-
-## License
-
-This project is owned by Tanish Gol. Add a LICENSE file for explicit licensing (MIT recommended).
+- Edit files in `src/data/`
+- Replace images in `src/Assets/`
+- Replace the CV at `public/Tanish_CV.pdf`
