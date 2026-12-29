@@ -5,7 +5,7 @@ import { aboutData } from "../data/about";
 
 export default function About() {
   return (
-    <section id={aboutData.sectionId} className="border-y border-line bg-surface py-16 sm:py-20">
+    <section id={aboutData.sectionId} className="border-y border-line bg-surface py-12 sm:py-16">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading eyebrow={aboutData.eyebrow} title={aboutData.title} subtitle={aboutData.subtitle} />
 

@@ -5,7 +5,7 @@ import { experienceData } from "../data/experience";
 
 export default function Experience() {
   return (
-    <section id={experienceData.sectionId} className="py-16 sm:py-20">
+    <section id={experienceData.sectionId} className="py-12 sm:py-16">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading
           eyebrow={experienceData.eyebrow}

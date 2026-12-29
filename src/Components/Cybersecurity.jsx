@@ -16,7 +16,7 @@ const interestIcons = {
 
 export default function Cybersecurity() {
   return (
-    <section id={cybersecurityData.sectionId} className="py-16 sm:py-20">
+    <section id={cybersecurityData.sectionId} className="py-12 sm:py-16">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading
           eyebrow={cybersecurityData.eyebrow}

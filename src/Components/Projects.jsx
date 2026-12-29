@@ -5,7 +5,7 @@ import { workData } from "../data/work";
 
 export default function Projects() {
   return (
-    <section id={workData.sectionId} className="border-y border-line bg-surface py-16 sm:py-20">
+    <section id={workData.sectionId} className="border-y border-line bg-surface py-12 sm:py-16">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading eyebrow={workData.eyebrow} title={workData.title} subtitle={workData.subtitle} />
 

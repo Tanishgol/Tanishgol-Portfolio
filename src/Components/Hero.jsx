@@ -19,7 +19,7 @@ export default function Hero() {
   };
 
   return (
-    <section id={devInfoData.sectionId} className="relative overflow-hidden py-16 md:py-20 lg:py-28">
+    <section id={devInfoData.sectionId} className="relative overflow-hidden py-12 md:py-16 lg:py-20">
       <div className="pointer-events-none absolute right-0 top-10 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgb(var(--accent)/0.18),transparent_68%)] lg:right-16" />
       <div className="relative mx-auto grid max-w-content items-center gap-12 px-5 md:px-6 lg:grid-cols-[1.1fr_0.9fr]">
         <FadeIn>

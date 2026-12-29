@@ -19,7 +19,7 @@ export default function Contact() {
   };
 
   return (
-    <section id={contactData.sectionId} className="border-y border-line bg-surface py-16 sm:py-20">
+    <section id={contactData.sectionId} className="border-y border-line bg-surface py-12 sm:py-16">
       <Toaster position="top-right" toastOptions={{ duration: 2800 }} />
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading

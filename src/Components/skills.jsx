@@ -5,7 +5,7 @@ import { skillsData } from "../data/skills";
 
 export default function Skills() {
   return (
-    <section id={skillsData.sectionId} className="py-16 sm:py-20">
+    <section id={skillsData.sectionId} className="py-12 sm:py-16">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading eyebrow={skillsData.eyebrow} title={skillsData.title} subtitle={skillsData.subtitle} />
 
