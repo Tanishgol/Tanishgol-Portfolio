@@ -6,6 +6,7 @@ export const navbarData = {
   navItems: [
     { id: "about", label: "About" },
     { id: "skills", label: "Skills" },
+    { id: "cybersecurity", label: "Cybersecurity" },
     { id: "education", label: "Education" },
     { id: "experience", label: "Experience" },
     { id: "projects", label: "Projects" },

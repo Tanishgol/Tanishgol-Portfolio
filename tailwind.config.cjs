@@ -21,7 +21,7 @@ module.exports = {
         highlight: "rgb(var(--highlight) / <alpha-value>)",
       },
       boxShadow: {
-        card: "0 10px 30px -18px rgb(15 23 42 / 0.28)",
+        card: "0 10px 30px -18px rgb(15 23 32 / 0.35)",
       },
       maxWidth: {
         content: "75rem",
