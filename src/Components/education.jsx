@@ -5,7 +5,7 @@ import { educationData } from "../data/education";
 
 export default function Education() {
   return (
-    <section id={educationData.sectionId} className="border-y border-line bg-surface py-12 sm:py-16">
+    <section id={educationData.sectionId} className="border-y border-line bg-bg py-12 sm:py-16 dark:bg-surface">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading
           eyebrow={educationData.eyebrow}

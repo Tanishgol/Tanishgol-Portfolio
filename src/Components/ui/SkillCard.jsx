@@ -11,11 +11,9 @@ import {
 import { FaBootstrap, FaJava, FaPython } from "react-icons/fa6";
 import { DiMongodb } from "react-icons/di";
 import { RiNextjsFill } from "react-icons/ri";
-import { SiExpress, SiGithub } from "react-icons/si";
-import { TbBrandCpp, TbFileTypePdf } from "react-icons/tb";
-import { HiOutlineShieldCheck } from "react-icons/hi2";
-import { MdOutlineSecurity } from "react-icons/md";
-import { HiOutlineCode } from "react-icons/hi";
+import { SiC, SiExpress, SiGithub, SiMysql, SiPostman, SiVercel } from "react-icons/si";
+import { TbApi, TbBrandCpp, TbFileTypePdf } from "react-icons/tb";
+import { HiOutlineCode, HiOutlineSwitchHorizontal } from "react-icons/hi";
 
 const iconMap = {
   html: BiLogoHtml5,
@@ -29,28 +27,30 @@ const iconMap = {
   nextjs: RiNextjsFill,
   node: BiLogoNodejs,
   express: SiExpress,
+  api: TbApi,
+  ajax: HiOutlineSwitchHorizontal,
   mongodb: DiMongodb,
+  mysql: SiMysql,
   git: BiLogoGit,
   github: SiGithub,
   java: FaJava,
   python: FaPython,
+  c: SiC,
   cpp: TbBrandCpp,
   jspdf: TbFileTypePdf,
-  "secure-systems": HiOutlineShieldCheck,
-  networks: MdOutlineSecurity,
-  risk: HiOutlineShieldCheck,
-  "secure-apps": MdOutlineSecurity,
+  postman: SiPostman,
+  vercel: SiVercel,
 };
 
 export default function SkillCard({ skill }) {
   const Icon = iconMap[skill.id];
 
   return (
-    <li className="flex items-center gap-3 rounded-2xl border border-line bg-bg px-3 py-3">
+    <li className="chip-hover flex min-w-0 items-center gap-3 rounded-2xl border border-line bg-bg px-3 py-3">
       <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-surface text-xl text-accent">
         {Icon ? <Icon aria-hidden="true" /> : <HiOutlineCode aria-hidden="true" />}
       </span>
-      <span className="text-sm font-semibold text-ink">{skill.label}</span>
+      <span className="min-w-0 text-sm font-semibold leading-5 text-ink">{skill.label}</span>
     </li>
   );
 }

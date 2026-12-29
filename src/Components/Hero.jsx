@@ -2,7 +2,6 @@ import { IoLocationOutline } from "react-icons/io5";
 import { HiOutlineDownload } from "react-icons/hi";
 import Button from "./ui/Button";
 import SocialLinks from "./ui/SocialLinks";
-import FadeIn from "./ui/FadeIn";
 import { devInfoData } from "../data/devinfo";
 import { navbarData } from "../data/navbar";
 import { scrollToSection } from "../utils/scroll";
@@ -19,10 +18,10 @@ export default function Hero() {
   };
 
   return (
-    <section id={devInfoData.sectionId} className="relative overflow-hidden py-12 md:py-16 lg:py-20">
+    <section id={devInfoData.sectionId} className="relative overflow-hidden bg-bg py-12 md:py-16 lg:py-20">
       <div className="pointer-events-none absolute right-0 top-10 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgb(var(--accent)/0.18),transparent_68%)] lg:right-16" />
       <div className="relative mx-auto grid max-w-content items-center gap-12 px-5 md:px-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <FadeIn>
+        <div>
           <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-accent">
             {devInfoData.greeting}
           </p>
@@ -62,9 +61,9 @@ export default function Hero() {
           </div>
 
           <SocialLinks links={devInfoData.socialLinks} className="mt-8" />
-        </FadeIn>
+        </div>
 
-        <FadeIn delay={0.08} className="flex justify-center lg:justify-end">
+        <div className="flex justify-center lg:justify-end">
           <div className="relative w-full max-w-[22rem]">
             <div
               className="absolute -inset-4 rounded-[24px] bg-[radial-gradient(circle_at_center,rgb(var(--accent)/0.22),transparent_70%)]"
@@ -88,7 +87,7 @@ export default function Hero() {
               />
             </div>
           </div>
-        </FadeIn>
+        </div>
       </div>
     </section>
   );

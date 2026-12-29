@@ -14,6 +14,7 @@
   --accent: 15 118 110;
   --accent-fg: 255 255 255;
   --highlight: 15 118 110;
+  --section-tint: 244 247 248;
   color-scheme: light;
 }
 
@@ -28,6 +29,7 @@
   --accent: 45 212 191;
   --accent-fg: 8 16 22;
   --highlight: 45 212 191;
+  --section-tint: 13 28 30;
   color-scheme: dark;
 }
 
@@ -39,6 +41,47 @@ html {
 body {
   @apply bg-bg font-sans text-ink antialiased;
   overflow-x: hidden;
+}
+
+html.theme-ready,
+html.theme-ready body {
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+html.theme-ready *:not(svg):not(path) {
+  transition-property: background-color, border-color, color, fill, stroke, text-decoration-color;
+  transition-duration: 220ms;
+  transition-timing-function: ease;
+}
+
+html.theme-ready .transition,
+html.theme-ready .card-lift,
+html.theme-ready .chip-hover {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter;
+  transition-duration: 180ms;
+  transition-timing-function: ease;
+}
+
+.card-lift {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background-color 220ms ease, color 220ms ease;
+}
+
+.card-lift:hover {
+  border-color: rgb(var(--accent) / 0.6);
+}
+
+.chip-hover {
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.chip-hover:hover {
+  border-color: rgb(var(--accent) / 0.55);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+  }
 }
 
 #root {
@@ -59,6 +102,12 @@ body {
     scroll-behavior: auto;
   }
 
+  html.theme-ready,
+  html.theme-ready body,
+  html.theme-ready *:not(svg):not(path) {
+    transition-duration: 0.01ms !important;
+  }
+
   *,
   *::before,
   *::after {
@@ -66,5 +115,9 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .card-lift:hover {
+    transform: none;
   }
 }

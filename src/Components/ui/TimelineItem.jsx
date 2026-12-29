@@ -9,7 +9,7 @@ export default function TimelineItem({
   tags,
 }) {
   return (
-    <article className="relative grid gap-5 rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6 md:grid-cols-[120px_1fr]">
+    <article className="card-lift relative grid gap-5 rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6 md:grid-cols-[120px_1fr]">
       <div className="flex items-start justify-center md:justify-start">
         <div className="flex h-20 w-full max-w-[140px] items-center justify-center rounded-2xl bg-white p-3">
           <img src={logo} alt={logoAlt} loading="lazy" decoding="async" className="max-h-14 w-auto object-contain" />

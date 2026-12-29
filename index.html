@@ -34,6 +34,16 @@
     <link rel="icon" type="image/x-icon" sizes="144x144" href="%BASE_URL%icon-144x144.ico" />
     <link rel="apple-touch-icon" href="%BASE_URL%og-image.jpg" />
 
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : prefersDark ? "dark" : "light";
+          if (theme === "dark") document.documentElement.classList.add("dark");
+        } catch (error) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -43,6 +53,11 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 1.5rem;">
+        This portfolio needs JavaScript to display. Enable JavaScript to view Tanish Gol’s work, projects, and contact details.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

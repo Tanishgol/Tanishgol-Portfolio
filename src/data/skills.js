@@ -2,18 +2,17 @@ export const skillsData = {
   sectionId: "skills",
   eyebrow: "Skills",
   title: "Skills",
-  subtitle: "The skills, tools, and technologies I work with.",
+  subtitle: "Technologies I use in development, study, and project work.",
   categories: [
     {
       id: "frontend",
       title: "Frontend Development",
       skills: [
-        { id: "html", label: "HTML" },
-        { id: "css", label: "CSS" },
+        { id: "html", label: "HTML5" },
+        { id: "css", label: "CSS3" },
         { id: "javascript", label: "JavaScript" },
         { id: "bootstrap", label: "Bootstrap 5" },
-        { id: "react", label: "React" },
-        { id: "redux", label: "Redux" },
+        { id: "react", label: "React.js" },
         { id: "tailwind", label: "Tailwind CSS" },
         { id: "nextjs", label: "Next.js" },
       ],
@@ -25,22 +24,27 @@ export const skillsData = {
         { id: "node", label: "Node.js" },
         { id: "express", label: "Express.js" },
         { id: "ajax", label: "AJAX" },
+        { id: "rest-api", label: "REST API" },
+        { id: "jwt", label: "JWT Authentication" },
       ],
     },
     {
       id: "databases",
       title: "Databases",
-      skills: [{ id: "mongodb", label: "MongoDB" }],
+      skills: [
+        { id: "mongodb", label: "MongoDB" },
+        { id: "sqlite", label: "SQLite" },
+        { id: "mysql", label: "MySQL" },
+      ],
     },
     {
       id: "languages",
       title: "Programming Languages",
       skills: [
         { id: "javascript-lang", label: "JavaScript" },
-        { id: "c", label: "C" },
+        { id: "python", label: "Python" },
         { id: "cpp", label: "C++" },
         { id: "java", label: "Java" },
-        { id: "python", label: "Python" },
       ],
     },
     {
@@ -49,17 +53,7 @@ export const skillsData = {
       skills: [
         { id: "git", label: "Git" },
         { id: "github", label: "GitHub" },
-        { id: "jspdf", label: "jsPDF" },
-      ],
-    },
-    {
-      id: "cybersecurity",
-      title: "Cybersecurity",
-      skills: [
-        { id: "secure-systems", label: "Secure systems" },
-        { id: "networks", label: "Networks" },
-        { id: "risk", label: "Risk management" },
-        { id: "secure-apps", label: "Secure web applications" },
+        { id: "postman", label: "Postman" },
       ],
     },
   ],

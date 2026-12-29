@@ -3,11 +3,12 @@ export const contactData = {
   eyebrow: "Contact",
   title: "Get in Touch",
   description:
-    "What's next? Feel free to reach out if you are looking for a developer, have a query, or simply want to connect.",
+    "If you are hiring, collaborating, or simply want to connect, I would be glad to hear from you.",
   email: {
     address: "goltanish2@gmail.com",
     copySuccess: "Email copied to clipboard.",
     copyError: "Could not copy the email. Please copy it manually.",
+    buttonLabel: "Send Email",
   },
   socialTitle: "You can also find me on these platforms.",
   socialLinks: [

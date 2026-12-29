@@ -1,8 +1,8 @@
 const variants = {
-  primary: "bg-accent text-accent-fg hover:opacity-90 shadow-sm",
+  primary: "bg-accent text-accent-fg shadow-sm hover:brightness-110 active:brightness-95",
   secondary:
-    "border border-line bg-surface text-ink hover:border-accent hover:text-accent",
-  ghost: "text-ink hover:bg-elevated",
+    "border border-line bg-surface text-ink hover:border-accent hover:bg-elevated hover:text-accent active:bg-elevated",
+  ghost: "text-ink hover:bg-elevated hover:text-accent",
 };
 
 export default function Button({

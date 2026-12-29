@@ -16,7 +16,7 @@ const interestIcons = {
 
 export default function Cybersecurity() {
   return (
-    <section id={cybersecurityData.sectionId} className="py-12 sm:py-16">
+    <section id={cybersecurityData.sectionId} className="bg-surface py-12 sm:py-16 dark:bg-section-tint">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <SectionHeading
           eyebrow={cybersecurityData.eyebrow}
@@ -26,7 +26,7 @@ export default function Cybersecurity() {
 
         <div className="grid gap-5 lg:grid-cols-2">
           <FadeIn>
-            <article className="h-full rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
+            <article className="card-lift h-full rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
               <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-button bg-elevated text-xl text-accent">
                 <HiOutlineShieldCheck aria-hidden="true" />
               </div>
@@ -42,7 +42,7 @@ export default function Cybersecurity() {
           </FadeIn>
 
           <FadeIn delay={0.05}>
-            <article className="h-full rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
+            <article className="card-lift h-full rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
               <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-button bg-elevated text-xl text-accent">
                 <MdOutlineSecurity aria-hidden="true" />
               </div>
@@ -59,7 +59,7 @@ export default function Cybersecurity() {
         </div>
 
         <FadeIn delay={0.08} className="mt-5">
-          <article className="rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
+          <article className="card-lift rounded-3xl border border-line bg-surface p-5 shadow-card sm:p-6">
             <h3 className="font-display text-xl font-semibold text-ink">
               {cybersecurityData.interests.title}
             </h3>
@@ -68,7 +68,7 @@ export default function Cybersecurity() {
               {cybersecurityData.interests.items.map((item) => {
                 const Icon = interestIcons[item.id] || HiOutlineShieldCheck;
                 return (
-                  <li key={item.id} className="rounded-2xl border border-line bg-bg p-4">
+                  <li key={item.id} className="chip-hover rounded-2xl border border-line bg-bg p-4">
                     <div className="flex items-start gap-3">
                       <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-surface text-lg text-accent">
                         <Icon aria-hidden="true" />
@@ -89,7 +89,7 @@ export default function Cybersecurity() {
         </FadeIn>
 
         <FadeIn delay={0.1} className="mt-5">
-          <article className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-5 shadow-card sm:flex-row sm:items-center sm:justify-between sm:p-6">
+          <article className="card-lift flex flex-col gap-5 rounded-3xl border border-line bg-surface p-5 shadow-card sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div>
               <h3 className="font-display text-xl font-semibold text-ink">
                 {cybersecurityData.profile.title}

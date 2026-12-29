@@ -34,17 +34,32 @@
     <link rel="icon" type="image/x-icon" sizes="144x144" href="/Tanishgol-Portfolio/icon-144x144.ico" />
     <link rel="apple-touch-icon" href="/Tanishgol-Portfolio/og-image.jpg" />
 
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : prefersDark ? "dark" : "light";
+          if (theme === "dark") document.documentElement.classList.add("dark");
+        } catch (error) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/Tanishgol-Portfolio/assets/index-431c766c.js"></script>
-    <link rel="stylesheet" href="/Tanishgol-Portfolio/assets/index-4c4a6859.css">
+    <script type="module" crossorigin src="/Tanishgol-Portfolio/assets/index-39801765.js"></script>
+    <link rel="stylesheet" href="/Tanishgol-Portfolio/assets/index-0f0f9ef3.css">
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 1.5rem;">
+        This portfolio needs JavaScript to display. Enable JavaScript to view Tanish Gol’s work, projects, and contact details.
+      </p>
+    </noscript>
     
   </body>
 </html>

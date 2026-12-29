@@ -48,6 +48,6 @@ export const cybersecurityData = {
     title: "TryHackMe Profile",
     description: "View my public TryHackMe profile for current learning activity.",
     label: "View TryHackMe profile",
-    url: "https://tryhackme.com/p/goltanish2",
+    url: "https://tryhackme.com/p/Tanishgol",
   },
 };
